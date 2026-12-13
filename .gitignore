@@ -168,3 +168,6 @@ venv/
 .venv/
 env/
 .env_python/
+
+# Personal interview preparation document
+/RetailVerse_Interview_Prep.docx
